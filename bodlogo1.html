@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <h1>Гараас өгөгдсөн бүхэл тоо 26-тай тэнцүү эсэхийг ол.</h1>
+  <style>
+    body{
+        background-color: rgb(125, 211, 143);
+    }
+    a{
+        text-decoration: none;
+        padding: 20px;
+    }
+</style>
+    </head>
+    <body>
+       
+         <a href="bodlogo1.html">Бодлого№1</a>
+          <a href="biydaalt2.html">Бодлого№2</a>
+        <a href="biydaalt3.html">Бодлого№3</a><br>
+        <input type="number" id="k">
+        <button onclick="a()">Check</button>
+        <p id="demo"></p>
+        <script>
+    function a(){
+        var x;
+        x=Number(document.getElementById("k").value);
+        if(x==26){
+            document.getElementById("demo").innerHTML="ijil too";    
+        }
+        else{
+            document.getElementById("demo").innerHTML="ijil bish too";    
+        }
+    }
+        </script>
+    </body>
+</html>

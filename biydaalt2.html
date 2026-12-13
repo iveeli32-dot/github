@@ -1,0 +1,36 @@
+
+<html>
+    <head>
+
+        <h1>Гараас b тоо өгөгдсөн бол 1-ээс b хүртэлх тоонуудын нийлбэрийг ол.</h1>
+<style>
+    body{
+        background-color: rgb(211, 125, 125);
+    }
+    a{
+        text-decoration: none;
+        padding: 20px;
+    }
+</style>
+    </head>
+    <body>
+       
+         <a href="bodlogo1.html">Бодлого№1</a>
+          <a href="biydaalt2.html">Бодлого№2</a>
+        <a href="biydaalt3.html">Бодлого№3</a><br>
+        <input type="text" id="human"/><br>
+        <button onclick="tsuiwan()">Хэвлэнэ үү</button>
+        <p id="demo"></p>
+        <script>
+            function tsuiwan(){
+                var b, i, n=0;
+                b=document.getElementById("human").value;
+    
+                    for(var i=1; i<=b; i++){
+                        n=n+i;
+                    }
+                document.getElementById("demo").innerHTML=a;
+            }
+        </script>
+    </body>
+</html>

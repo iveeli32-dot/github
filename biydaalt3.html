@@ -1,0 +1,37 @@
+ <html>
+ <head>
+        <h1> Гараас k бүхэл тоо өгөгдсөн бол 9-ийн цифрүүдийн нийлбэрийг ол.</h1>
+<style>
+    body{
+        background-color: rgb(77, 133, 206);
+    }
+    a{
+        text-decoration: none;
+        padding: 20px;
+    }
+</style>
+    </head>
+    <body>
+        
+         <a href="bodlogo1.html">Бодлого1</a>
+          <a href="biydaalt2.html">Бодлого2</a>
+        <a href="biydaalt3.html">Бодлого3</a><br>
+        <input type="number" id="h"/><br>
+        <button onclick="a()">Last digit</button>
+        <p id="result"></p>
+        <script>
+        function a(){
+            var k,s=0,n;
+            k=Number(document.getElementById("h").value);
+            
+            while(k>0){
+                n=k%10;
+                s=s+n;
+                k=(k-n)/10;
+            }
+            
+            document.getElementById("result").innerHTML=n;
+        }
+        </script>
+    </body>
+</html>
